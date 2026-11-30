@@ -25,7 +25,7 @@ Tabel ini dibuat otomatis dari `sources.json`. Edit daftar di file JSON; perubah
 | [Ditjen Minerba](https://www.minerba.esdm.go.id/) | Regulator | Pertambangan & alat berat | Pantau akses | awareness, acquisition | Pantau akses |
 | [Kompas Otomotif—Niaga](https://otomotif.kompas.com/niaga) | Media | Kendaraan niaga, Teknologi armada | Pantau akses | awareness | Pantau akses |
 | [detikOto—Kendaraan Niaga](https://oto.detik.com/kendaraan-niaga) | Media | Kendaraan niaga, Teknologi armada | Pantau akses | awareness | Pantau akses |
-| [Logistik News—Transportasi & Logistik](https://www.logistiknews.id/topic/transportasi-logistik/) | Media industri | Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
+| [Logistik News—Transportasi & Logistik](https://www.logistiknews.id/) | Media industri | Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
 | [Bisnis.com—Transportasi & Logistik](https://ekonomi.bisnis.com/transportasi-logistik) | Media | Transportasi & logistik | Pantau akses | awareness, acquisition | Pantau akses |
 | [ANTARA—Ekonomi/Bisnis](https://www.antaranews.com/ekonomi/bisnis) | Kantor berita | Ekonomi, Transportasi & logistik, BBM & energi | Pantau akses | awareness, acquisition | Pantau akses |
 | [Petromindo](https://www.petromindo.com/) | Media industri | Pertambangan & alat berat | Sedang | awareness | Aktif |
@@ -34,6 +34,11 @@ Tabel ini dibuat otomatis dari `sources.json`. Edit daftar di file JSON; perubah
 | [Investor Daily](https://investor.id/) | Media | Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
 | [Holopis.com](https://holopis.com/) | Media | Ekonomi, Transportasi & logistik, BBM & energi | Sedang | awareness, acquisition | Aktif |
 | [Supply Chain Indonesia](https://supplychainindonesia.com/publikasi/) | Media industri | Transportasi & logistik | Sedang | awareness, acquisition | Aktif |
+| [Kontan—Industri](https://industri.kontan.co.id/) | Media | Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
+| [SitusEnergi.com](https://situsenergi.com/) | Media industri | BBM & energi | Tinggi | awareness, acquisition | Aktif |
+| [Ocean Week](https://oceanweek.co.id/) | Media industri | Transportasi & logistik | Sedang | awareness | Aktif |
+| [Kabar Penumpang](https://kabarpenumpang.com/) | Media | Transportasi & logistik | Sedang | awareness | Aktif |
+| [BeritaTrans](https://beritatrans.com/) | Media industri | Transportasi & logistik, Kendaraan niaga | Sedang | awareness | Aktif |
 <!-- sources-table:end -->
 
 ## Membaca daftar
