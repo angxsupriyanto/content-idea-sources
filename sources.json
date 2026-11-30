@@ -208,7 +208,7 @@
       "id": "bpjt",
       "keywords": [],
       "name": "BPJT",
-      "notes": "Jalan tol, akses dan perubahan infrastruktur.",
+      "notes": "Jalan tol, akses dan perubahan infrastruktur. Feed RSS basi sejak 25 Agu 2026 — dihapus 30 Nov 2026; scan via URL utama.",
       "priority": "medium",
       "status": "active",
       "topics": [
@@ -220,8 +220,7 @@
           "purpose": "berita",
           "url": "https://bpjt.pu.go.id/berita/"
         }
-      ],
-      "rss_url": "https://bpjt.pu.go.id/feed/"
+      ]
     },
     {
       "content_goal": [
@@ -341,7 +340,7 @@
       "id": "logistik-news",
       "keywords": [],
       "name": "Logistik News—Transportasi & Logistik",
-      "notes": "Trucking, asosiasi, pelabuhan dan kendala distribusi.",
+      "notes": "Trucking, asosiasi, pelabuhan dan kendala distribusi. URL topik basi sejak Feb 2026 — diganti ke homepage 30 Nov 2026.",
       "priority": "high",
       "status": "active",
       "topics": [
@@ -351,7 +350,7 @@
       "urls": [
         {
           "purpose": "liputan_industri",
-          "url": "https://www.logistiknews.id/topic/transportasi-logistik/"
+          "url": "https://www.logistiknews.id/"
         }
       ]
     },
@@ -488,7 +487,7 @@
         }
       ],
       "keywords": [],
-      "notes": "Pengganti Bisnis.com—Transportasi & Logistik (domain diblokir policy, 8 Okt 2026). Media bisnis nasional; saring ketat untuk operasional armada darat.",
+      "notes": "Pengganti Bisnis.com—Transportasi & Logistik (domain diblokir policy, 8 Okt 2026). Media bisnis nasional; saring ketat untuk operasional armada darat. Feed sempat diduga mati sejak 29 Okt 2026 — terverifikasi hidup & segar 28 Nov 2026 (pubDate dibungkus CDATA).",
       "rss_url": "https://investor.id/feed"
     },
     {
@@ -543,6 +542,130 @@
       ],
       "notes": "Lembaga riset/konsultasi logistik; publikasi Berita, Artikel, dan Catatan seputar logistik nasional. Sebagian konten kurasi dari media lain — cek ke sumber aslinya bila dipakai sebagai referensi.",
       "rss_url": "https://supplychainindonesia.com/feed/"
+    },
+    {
+      "id": "kontan-industri",
+      "name": "Kontan—Industri",
+      "type": "media",
+      "priority": "high",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik"
+      ],
+      "content_goal": [
+        "awareness",
+        "acquisition"
+      ],
+      "urls": [
+        {
+          "url": "https://industri.kontan.co.id/",
+          "purpose": "liputan_industri"
+        }
+      ],
+      "keywords": [
+        "logistik",
+        "last-mile",
+        "industri"
+      ],
+      "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Media bisnis nasional, rubrik industri; saring ketat untuk operasional armada darat.",
+      "rss_url": "https://industri.kontan.co.id/rss"
+    },
+    {
+      "id": "situs-energi",
+      "name": "SitusEnergi.com",
+      "type": "media_industri",
+      "priority": "high",
+      "status": "active",
+      "topics": [
+        "bbm_energi"
+      ],
+      "content_goal": [
+        "awareness",
+        "acquisition"
+      ],
+      "urls": [
+        {
+          "url": "https://situsenergi.com/",
+          "purpose": "liputan_industri"
+        }
+      ],
+      "keywords": [
+        "BBM",
+        "solar",
+        "SPBU"
+      ],
+      "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Media energi; saring ketat (banyak CSR/migas hulu). Sudah menyumbang 1 ide di arsip.",
+      "rss_url": "https://situsenergi.com/feed/"
+    },
+    {
+      "id": "ocean-week",
+      "name": "Ocean Week",
+      "type": "media_industri",
+      "priority": "medium",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik"
+      ],
+      "content_goal": [
+        "awareness"
+      ],
+      "urls": [
+        {
+          "url": "https://oceanweek.co.id/",
+          "purpose": "liputan_industri"
+        }
+      ],
+      "keywords": [
+        "pelabuhan",
+        "maritim",
+        "biaya logistik"
+      ],
+      "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Maritim/pelabuhan — relevan sekunder (biaya logistik, distribusi); supporting.",
+      "rss_url": "https://oceanweek.co.id/feed/"
+    },
+    {
+      "id": "kabar-penumpang",
+      "name": "Kabar Penumpang",
+      "type": "media",
+      "priority": "medium",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik"
+      ],
+      "content_goal": [
+        "awareness"
+      ],
+      "urls": [
+        {
+          "url": "https://kabarpenumpang.com/",
+          "purpose": "liputan_industri"
+        }
+      ],
+      "keywords": [],
+      "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Mayoritas penumpang/kereta/aviasi — saring sangat ketat. Sudah menyumbang 1 ide di arsip.",
+      "rss_url": "https://kabarpenumpang.com/feed/"
+    },
+    {
+      "id": "beritatrans",
+      "name": "BeritaTrans",
+      "type": "media_industri",
+      "priority": "medium",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik",
+        "kendaraan_niaga"
+      ],
+      "content_goal": [
+        "awareness"
+      ],
+      "urls": [
+        {
+          "url": "https://beritatrans.com/",
+          "purpose": "liputan_industri"
+        }
+      ],
+      "keywords": [],
+      "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Cadangan; tanpa RSS (feed 404) — scan via browser. Konten berat lokal Bekasi."
     }
   ]
 }
