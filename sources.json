@@ -90,7 +90,7 @@
       "keywords": [],
       "name": "JDIH Kemenhub",
       "notes": "Periksa status, tanggal berlaku, dan isi pasal; tidak selalu berisi berita baru.",
-      "priority": "high",
+      "priority": "supporting",
       "status": "active",
       "topics": [
         "regulasi",
@@ -113,7 +113,7 @@
       "keywords": [],
       "name": "JDIH ESDM",
       "notes": "Periksa dokumen peraturan asli dan status berlakunya.",
-      "priority": "high",
+      "priority": "supporting",
       "status": "active",
       "topics": [
         "regulasi",
@@ -164,7 +164,7 @@
       "keywords": [],
       "name": "KNKT—LLAJ",
       "notes": "Temuan dan rekomendasi investigasi kecelakaan jalan.",
-      "priority": "high",
+      "priority": "supporting",
       "status": "active",
       "topics": [
         "keselamatan_armada",
@@ -175,28 +175,6 @@
         {
           "purpose": "laporan_investigasi",
           "url": "https://knkt.go.id/subkomite/llaj"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness",
-        "acquisition"
-      ],
-      "id": "ditjen-bina-marga",
-      "keywords": [],
-      "name": "Ditjen Bina Marga",
-      "notes": "Jalan nasional, jembatan, gangguan rute.",
-      "priority": "medium",
-      "status": "active",
-      "topics": [
-        "transportasi_logistik"
-      ],
-      "type": "infrastruktur",
-      "urls": [
-        {
-          "purpose": "berita",
-          "url": "https://binamarga.pu.go.id/berita"
         }
       ]
     },
@@ -247,93 +225,6 @@
     },
     {
       "content_goal": [
-        "awareness"
-      ],
-      "id": "bps-transportasi",
-      "keywords": [],
-      "name": "BPS—Statistik Transportasi",
-      "notes": "Data untuk konteks dan artikel evergreen; frekuensi bukan harian.",
-      "priority": "supporting",
-      "status": "active",
-      "topics": [
-        "transportasi_logistik"
-      ],
-      "type": "data",
-      "urls": [
-        {
-          "purpose": "statistik",
-          "url": "https://www.bps.go.id/id/statistics-table?subject=560"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness",
-        "acquisition"
-      ],
-      "id": "ditjen-minerba",
-      "keywords": [],
-      "name": "Ditjen Minerba",
-      "notes": "Situs terpantau dalam perbaikan pada 27 Sep 2026; gunakan ESDM dan JDIH sebagai cadangan.",
-      "priority": "monitor",
-      "status": "monitor",
-      "topics": [
-        "pertambangan_alat_berat"
-      ],
-      "type": "regulator",
-      "urls": [
-        {
-          "purpose": "berita",
-          "url": "https://www.minerba.esdm.go.id/"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness"
-      ],
-      "id": "kompas-otomotif-niaga",
-      "keywords": [],
-      "name": "Kompas Otomotif—Niaga",
-      "notes": "Truk, bus, pengemudi, kendaraan niaga; verifikasi klaim ke sumber asli. Domain diblokir policy sejak 8 Okt 2026; digantikan oleh mounture-komersial.",
-      "priority": "monitor",
-      "status": "monitor",
-      "topics": [
-        "kendaraan_niaga",
-        "teknologi_armada"
-      ],
-      "type": "media",
-      "urls": [
-        {
-          "purpose": "liputan_industri",
-          "url": "https://otomotif.kompas.com/niaga"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness"
-      ],
-      "id": "detikoto-kendaraan-niaga",
-      "keywords": [],
-      "name": "detikOto—Kendaraan Niaga",
-      "notes": "Produk, operator, pengemudi dan isu industri; cek sumber kutipan. Domain diblokir policy sejak 8 Okt 2026; digantikan oleh transportasi-media.",
-      "priority": "monitor",
-      "status": "monitor",
-      "topics": [
-        "kendaraan_niaga",
-        "teknologi_armada"
-      ],
-      "type": "media",
-      "urls": [
-        {
-          "purpose": "liputan_industri",
-          "url": "https://oto.detik.com/kendaraan-niaga"
-        }
-      ]
-    },
-    {
-      "content_goal": [
         "awareness",
         "acquisition"
       ],
@@ -351,52 +242,6 @@
         {
           "purpose": "liputan_industri",
           "url": "https://www.logistiknews.id/"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness",
-        "acquisition"
-      ],
-      "id": "bisnis-transportasi-logistik",
-      "keywords": [],
-      "name": "Bisnis.com—Transportasi & Logistik",
-      "notes": "Cakupan banyak moda; saring ketat untuk operasional armada darat. Domain diblokir policy sejak 8 Okt 2026; digantikan oleh investor-daily.",
-      "priority": "monitor",
-      "status": "monitor",
-      "topics": [
-        "transportasi_logistik"
-      ],
-      "type": "media",
-      "urls": [
-        {
-          "purpose": "liputan_industri",
-          "url": "https://ekonomi.bisnis.com/transportasi-logistik"
-        }
-      ]
-    },
-    {
-      "content_goal": [
-        "awareness",
-        "acquisition"
-      ],
-      "id": "antara-ekonomi-bisnis",
-      "keywords": [],
-      "name": "ANTARA—Ekonomi/Bisnis",
-      "notes": "Rubrik luas; cari kata kunci armada, logistik, BBM, tambang; cek rilis asal. Domain diblokir policy sejak 8 Okt 2026; digantikan oleh holopis.",
-      "priority": "monitor",
-      "status": "monitor",
-      "topics": [
-        "ekonomi",
-        "transportasi_logistik",
-        "bbm_energi"
-      ],
-      "type": "kantor_berita",
-      "urls": [
-        {
-          "purpose": "liputan_ekonomi",
-          "url": "https://www.antaranews.com/ekonomi/bisnis"
         }
       ]
     },
@@ -487,8 +332,7 @@
         }
       ],
       "keywords": [],
-      "notes": "Pengganti Bisnis.com—Transportasi & Logistik (domain diblokir policy, 8 Okt 2026). Media bisnis nasional; saring ketat untuk operasional armada darat. Feed sempat diduga mati sejak 29 Okt 2026 — terverifikasi hidup & segar 28 Nov 2026 (pubDate dibungkus CDATA).",
-      "rss_url": "https://investor.id/feed"
+      "notes": "Pengganti Bisnis.com—Transportasi & Logistik (domain diblokir policy, 8 Okt 2026). Media bisnis nasional; saring ketat untuk operasional armada darat. Feed sempat diduga mati sejak 29 Okt 2026 — terverifikasi hidup & segar 28 Nov 2026 (pubDate dibungkus CDATA). Feed 404 sejak 9 Des 2026 lalu 403 — rss_url dihapus 28 Des 2026 (maintenance bulanan); scan via homepage."
     },
     {
       "id": "holopis",
@@ -666,6 +510,95 @@
       ],
       "keywords": [],
       "notes": "Ditambah 30 Nov 2026 (maintenance bulanan). Cadangan; tanpa RSS (feed 404) — scan via browser. Konten berat lokal Bekasi."
+    },
+    {
+      "content_goal": [
+        "awareness"
+      ],
+      "id": "kabaroto-otokomersial",
+      "keywords": [],
+      "name": "KabarOto—OtoKomersial",
+      "notes": "Ditambah 28 Des 2026 (maintenance bulanan). Rubrik kendaraan niaga; tanpa RSS (403) — scan via halaman kategori.",
+      "priority": "medium",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik",
+        "kendaraan_niaga"
+      ],
+      "type": "media_industri",
+      "urls": [
+        {
+          "purpose": "liputan_industri",
+          "url": "https://kabaroto.com/post/category/otokomersial"
+        }
+      ]
+    },
+    {
+      "content_goal": [
+        "awareness"
+      ],
+      "id": "maritimnews",
+      "keywords": [],
+      "name": "MaritimNews",
+      "notes": "Ditambah 28 Des 2026 (maintenance bulanan). Liputan pelabuhan & penyeberangan truk; melengkapi Ocean Week.",
+      "priority": "medium",
+      "rss_url": "https://maritimnews.com/feed/",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik"
+      ],
+      "type": "media_industri",
+      "urls": [
+        {
+          "purpose": "liputan_industri",
+          "url": "https://maritimnews.com/"
+        }
+      ]
+    },
+    {
+      "content_goal": [
+        "awareness",
+        "acquisition"
+      ],
+      "id": "suar-logistik",
+      "keywords": [],
+      "name": "SUAR—Logistik/Truk",
+      "notes": "Ditambah 28 Des 2026 (maintenance bulanan). Sudut dunia usaha/industri; feed /rss/ kosong (0 item) — scan via homepage.",
+      "priority": "medium",
+      "status": "active",
+      "topics": [
+        "transportasi_logistik"
+      ],
+      "type": "media",
+      "urls": [
+        {
+          "purpose": "liputan_industri",
+          "url": "https://www.suar.id/"
+        }
+      ]
+    },
+    {
+      "content_goal": [
+        "awareness",
+        "acquisition"
+      ],
+      "id": "ruang-energi",
+      "keywords": [],
+      "name": "RuangEnergi",
+      "notes": "Ditambah 28 Des 2026 (maintenance bulanan). Analisis energi & tata kelola solar subsidi; pasangan SitusEnergi.",
+      "priority": "medium",
+      "rss_url": "https://www.ruangenergi.com/feed/",
+      "status": "active",
+      "topics": [
+        "bbm_energi"
+      ],
+      "type": "media_industri",
+      "urls": [
+        {
+          "purpose": "liputan_industri",
+          "url": "https://www.ruangenergi.com/"
+        }
+      ]
     }
   ]
 }
