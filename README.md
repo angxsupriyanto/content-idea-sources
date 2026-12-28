@@ -14,20 +14,13 @@ Tabel ini dibuat otomatis dari `sources.json`. Edit daftar di file JSON; perubah
 | [Ditjen Perhubungan Darat](https://hubdat.kemenhub.go.id/id/publikasi/) | Regulator | Transportasi & logistik, Regulasi, Keselamatan armada | Tinggi | awareness, acquisition | Aktif |
 | [Kementerian ESDM](https://www.esdm.go.id/id/media-center/arsip-berita) | Regulator | BBM & energi, Pertambangan & alat berat | Tinggi | awareness, acquisition | Aktif |
 | [BPH Migas](https://www.bphmigas.go.id/berita/) | Regulator | BBM & energi | Tinggi | awareness, acquisition | Aktif |
-| [JDIH Kemenhub](https://jdih.dephub.go.id/peraturan/index) | Dokumen hukum | Regulasi, Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
-| [JDIH ESDM](https://jdih.esdm.go.id/) | Dokumen hukum | Regulasi, BBM & energi, Pertambangan & alat berat | Tinggi | awareness, acquisition | Aktif |
+| [JDIH Kemenhub](https://jdih.dephub.go.id/peraturan/index) | Dokumen hukum | Regulasi, Transportasi & logistik | Pendukung | awareness, acquisition | Aktif |
+| [JDIH ESDM](https://jdih.esdm.go.id/) | Dokumen hukum | Regulasi, BBM & energi, Pertambangan & alat berat | Pendukung | awareness, acquisition | Aktif |
 | [APTRINDO—News](https://aptrindo.id/news/) | Asosiasi | Transportasi & logistik, Kendaraan niaga | Tinggi | awareness, acquisition | Aktif |
-| [KNKT—LLAJ](https://knkt.go.id/subkomite/llaj) | Investigasi | Keselamatan armada, Transportasi & logistik | Tinggi | awareness | Aktif |
-| [Ditjen Bina Marga](https://binamarga.pu.go.id/berita) | Infrastruktur | Transportasi & logistik | Sedang | awareness, acquisition | Aktif |
+| [KNKT—LLAJ](https://knkt.go.id/subkomite/llaj) | Investigasi | Keselamatan armada, Transportasi & logistik | Pendukung | awareness | Aktif |
 | [BPJT](https://bpjt.pu.go.id/berita/) | Infrastruktur | Transportasi & logistik | Sedang | awareness, acquisition | Aktif |
 | [Korlantas Polri](https://korlantas.polri.go.id/) | Penegak hukum | Regulasi, Keselamatan armada | Sedang | awareness, acquisition | Aktif |
-| [BPS—Statistik Transportasi](https://www.bps.go.id/id/statistics-table?subject=560) | Data | Transportasi & logistik | Pendukung | awareness | Aktif |
-| [Ditjen Minerba](https://www.minerba.esdm.go.id/) | Regulator | Pertambangan & alat berat | Pantau akses | awareness, acquisition | Pantau akses |
-| [Kompas Otomotif—Niaga](https://otomotif.kompas.com/niaga) | Media | Kendaraan niaga, Teknologi armada | Pantau akses | awareness | Pantau akses |
-| [detikOto—Kendaraan Niaga](https://oto.detik.com/kendaraan-niaga) | Media | Kendaraan niaga, Teknologi armada | Pantau akses | awareness | Pantau akses |
 | [Logistik News—Transportasi & Logistik](https://www.logistiknews.id/) | Media industri | Transportasi & logistik | Tinggi | awareness, acquisition | Aktif |
-| [Bisnis.com—Transportasi & Logistik](https://ekonomi.bisnis.com/transportasi-logistik) | Media | Transportasi & logistik | Pantau akses | awareness, acquisition | Pantau akses |
-| [ANTARA—Ekonomi/Bisnis](https://www.antaranews.com/ekonomi/bisnis) | Kantor berita | Ekonomi, Transportasi & logistik, BBM & energi | Pantau akses | awareness, acquisition | Pantau akses |
 | [Petromindo](https://www.petromindo.com/) | Media industri | Pertambangan & alat berat | Sedang | awareness | Aktif |
 | [Oto Mounture—Komersial](https://oto.mounture.com/komersial/) | Media | Kendaraan niaga, Teknologi armada | Tinggi | awareness | Aktif |
 | [Transportasi Media Indonesia](https://transportasimedia.com/) | Media industri | Kendaraan niaga, Teknologi armada | Tinggi | awareness | Aktif |
@@ -39,6 +32,10 @@ Tabel ini dibuat otomatis dari `sources.json`. Edit daftar di file JSON; perubah
 | [Ocean Week](https://oceanweek.co.id/) | Media industri | Transportasi & logistik | Sedang | awareness | Aktif |
 | [Kabar Penumpang](https://kabarpenumpang.com/) | Media | Transportasi & logistik | Sedang | awareness | Aktif |
 | [BeritaTrans](https://beritatrans.com/) | Media industri | Transportasi & logistik, Kendaraan niaga | Sedang | awareness | Aktif |
+| [KabarOto—OtoKomersial](https://kabaroto.com/post/category/otokomersial) | Media industri | Transportasi & logistik, Kendaraan niaga | Sedang | awareness | Aktif |
+| [MaritimNews](https://maritimnews.com/) | Media industri | Transportasi & logistik | Sedang | awareness | Aktif |
+| [SUAR—Logistik/Truk](https://www.suar.id/) | Media | Transportasi & logistik | Sedang | awareness, acquisition | Aktif |
+| [RuangEnergi](https://www.ruangenergi.com/) | Media industri | BBM & energi | Sedang | awareness, acquisition | Aktif |
 <!-- sources-table:end -->
 
 ## Membaca daftar
